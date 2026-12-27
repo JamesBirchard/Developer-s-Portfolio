@@ -67,7 +67,7 @@ export default function ProjectCard({ project, isFeaturedLayout, onOpenDetails }
           {!isPlaceholder && (
             <>
               <a
-                href="https://kora-roasters-nu.vercel.app/"
+                href={project.liveUrl}
                 target="_blank"
                 rel="noreferrer"
                 className="btn btn-outline-dark project-btn"
