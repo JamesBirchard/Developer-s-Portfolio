@@ -1,16 +1,46 @@
-# React + Vite
+# James Lamosao — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal web development portfolio showcasing responsive, interactive frontend projects built with **React**, **JavaScript**, **CSS**, and **Vite**, deployed on **Vercel**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* **Responsive Layout** — Adapts cleanly across desktop, tablet, and mobile viewports.
+* **Interactive Hover Animations** — Subtle, CSS-driven transitions for tactile feedback.
+* **Working Contact Form** — Client-side message handling powered by **EmailJS**.
+* **Featured Projects Showcase** — Highlights frontend web applications including:
+  * **MonoDesk** — Minimalist desk hardware e-commerce storefront with persistent cart, wishlist, filtering/sorting, and custom scroll-reveal animations (`React`, `Vite`, `React Router`, `localStorage`).
+  * **React E-Commerce Shopping Cart** — Dynamic item quantities and real-time checkout totals.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+* **Frontend:** React, JavaScript (ES6+), HTML5, CSS3
+* **Build Tool:** Vite
+* **Form Handling:** EmailJS
+* **Deployment:** Vercel
+
+---
+
+## Getting Started
+
+### Prerequisites
+* Node.js (v18+ recommended)
+* npm
+
+### Installation & Local Development
+
+```bash
+# Clone the repository
+git clone [https://github.com/JamesBirchard/developers-portfolio.git](https://github.com/JamesBirchard/developers-portfolio.git)
+
+# Navigate into the project directory
+cd developers-portfolio
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
