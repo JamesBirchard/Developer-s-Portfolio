@@ -35,7 +35,7 @@ A personal web development portfolio showcasing responsive, interactive frontend
 
 ```bash
 # Clone the repository
-git clone [https://github.com/JamesBirchard/developers-portfolio.git](https://github.com/JamesBirchard/developers-portfolio.git)
+git clone https://github.com/JamesBirchard/developers-portfolio.git
 
 # Navigate into the project directory
 cd developers-portfolio
