@@ -277,6 +277,6 @@ export const CONTACT_INFO = {
   subtext:
     'Have a project in mind, need a clean landing page, or looking for a remote frontend collaborator? Send a message or reach out directly.',
   email: 'jameslamosao1@gmail.com',
-  githubUrl: 'https://github.com/YOUR_USERNAME',
+  githubUrl: 'https://github.com/JamesBirchard',
   linkedinUrl: 'https://linkedin.com/in/YOUR_USERNAME',
 };
