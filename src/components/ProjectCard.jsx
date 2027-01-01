@@ -15,7 +15,9 @@ export default function ProjectCard({ project, isFeaturedLayout, onOpenDetails }
           <span className="browser-dot dot-red" />
           <span className="browser-dot dot-yellow" />
           <span className="browser-dot dot-green" />
-          <span className="browser-url">{project.id}.vercel.app</span>
+          <span className="browser-url">
+            {project.browserUrl || `${project.id}.vercel.app`}
+          </span>
         </div>
         <div className="project-image-wrap">
           <img

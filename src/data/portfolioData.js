@@ -26,7 +26,7 @@ export const HIGHLIGHTS = [
   {
     id: 'builds',
     label: 'Featured Builds',
-    value: '2 Live + 1 Concept',
+    value: '3 Live Builds',
     detail: 'Deployed production storefronts & apps',
   },
   {
@@ -74,7 +74,6 @@ export const PROJECT_CATEGORIES = [
   'All',
   'E-Commerce',
   'Hospitality',
-  'Web App',
 ];
 
 export const PROJECTS = [
@@ -147,35 +146,36 @@ export const PROJECTS = [
     },
   },
   {
-    id: 'service-booking-concept',
-    title: 'Local Service Landing Page (Concept)',
-    category: 'Web App',
+    id: 'monodesk',
+    title: 'MonoDesk',
+    category: 'E-Commerce',
     accent: 'lavender',
     featured: false,
     shortDescription:
-      'Placeholder slot for your next polished project—such as a local service booking site, interactive quote calculator, or SaaS landing page.',
-    image:
-      'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=85',
-    imageAlt: 'Modern web application layout concept preview',
-    tech: ['React', 'JavaScript', 'CSS Grid', 'Responsive UI'],
+      'A minimalist desk-accessory storefront featuring product filtering, persistent cart and wishlist state, scroll-reveal animations, and Supabase user authentication.',
+    image: '/monodesk_preview.jpg',
+    imageAlt: 'MonoDesk minimalist desk-accessory storefront preview',
+    browserUrl: 'monodesk-eta.vercel.app',
+    tech: ['React', 'Vite', 'Supabase', 'CSS'],
     highlights: [
-      'Ready to swap with your next build',
-      'Conversion-focused section structure',
-      'Clean component reusability',
+      'Supabase Auth & Postgres RLS-protected wishlist sync',
+      'Persistent cart, wishlist, and product filtering',
+      'Responsive minimalist UI with React Router navigation',
     ],
-    liveUrl: '#',
-    githubUrl: '#',
+    liveUrl: 'https://monodesk-eta.vercel.app',
+    githubUrl: 'https://github.com/JamesBirchard/MonoDesk',
     caseStudy: {
       overview:
-        'This card is intentionally set up as a realistic placeholder so you can drop in your third live build (e.g., an updated local service site or interactive tool) simply by updating src/data/portfolioData.js.',
+        'MonoDesk is a minimalist desk-accessory storefront built with React, Vite, and Supabase. It combines clean product discovery and scroll-reveal animations with authenticated, persistent shopping flows.',
       challenge:
-        'Adding new projects to a hardcoded layout often requires duplicating markup and tweaking grid alignments.',
+        'Keeping cart and wishlist state responsive across sessions while securely syncing user wishlists to a backend requires both reliable client-side state and strict per-user database access controls.',
       solution:
-        'Because the ProjectsSection reads directly from this array, swapping in a real URL, title, and screenshot updates both the card and its Case Study modal automatically.',
+        'Integrated Supabase Auth with Postgres Row-Level Security (RLS) policies to protect user-specific wishlist data, paired with persistent cart and wishlist state, product filtering, and client-side routing via React Router.',
       features: [
-        'Data-driven card and modal rendering',
-        'Automatic category filtering support',
-        'Browser-frame screenshot container enforcing a consistent 16:10 ratio',
+        'Supabase user authentication with Postgres RLS-protected wishlist sync',
+        'Interactive product filtering across minimalist desk accessories',
+        'Persistent shopping cart and wishlist state across sessions',
+        'Responsive minimalist UI with React Router navigation and scroll-reveal animations',
       ],
     },
   },
